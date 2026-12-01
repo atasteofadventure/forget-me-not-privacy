@@ -50,55 +50,120 @@
       </header>
 
       <section id="privacy" aria-labelledby="privacy-heading">
-        <h2 id="privacy-heading">Your garden, with optional backup</h2>
-        <p>Forget Me Not stores your name, friends’ names, birthdays, check-in history, notes, linked contact details, preferences and garden progress on your device. You can use the garden without an account. If you choose an account, the app also backs up your garden as described below. We do not show advertising, track you across other apps, or sell your information. Your operating system may separately include app data in device backups.</p>
+        <h2 id="privacy-heading">In short</h2>
+        <ul>
+          <li>Your garden is kept on your phone. Every feature works without an account.</li>
+          <li>If you choose to sign in with Apple or Google, your garden is also backed up to our cloud storage so you can recover it.</li>
+          <li>The app sends crash reports and anonymous usage counts to help us fix and improve it. You can turn either off in Settings.</li>
+          <li>We do not show ads, track you across other apps or websites, or sell your data.</li>
+        </ul>
+        <p>This policy covers the Forget Me Not app for iPhone. “We” means the developer of Forget Me Not.</p>
 
-        <h2>Accounts and cloud backups</h2>
-        <p>You can create an account or sign in with Apple or Google. The provider shares an account identifier, email address and any basic profile information included in its sign-in response with Supabase, our authentication and database provider. Apple may supply a private relay email if you choose Hide My Email. We use this identity to manage your account; the app does not receive your Apple or Google password. A sign-in session is stored on this device. While signed in, the app sends your name, friends’ names and birthdays, check-in intervals and history, saved notes and note follow-up dates, plant choices, garden positions, decorations and unlock progress to your private account backup. Linked contact identifiers and phone numbers, unfinished note drafts, device permissions and preferences are excluded. Supabase and your sign-in provider also process technical connection and authentication information needed to operate and protect the service. Backups are access-controlled to your account; they are not end-to-end encrypted. We use this information to provide account access and garden recovery.</p>
+        <h2>What is kept on your phone</h2>
+        <p>The app stores what you enter or choose:</p>
+        <ul>
+          <li>your name</li>
+          <li>your friends’ names and birthdays, and how often you want to be in touch</li>
+          <li>your check-in history (each time you water a friend’s plant)</li>
+          <li>your notes, their reminder dates and any unfinished drafts</li>
+          <li>contact details you link to a friend, described under Linked contacts</li>
+          <li>your garden: plants, positions, decorations and unlock progress</li>
+          <li>your settings, including your reminder time</li>
+          <li>technical records: the date the app was installed, the random IDs described below, and, if you sign in, your account’s identifier and the time of your last backup</li>
+          <li>a short record of recent days you opened the app, and of reminders shown and tapped. The app uses these to time reminders, to decide when to offer a backup account, and to decide when to ask iOS to show Apple’s rating request.</li>
+        </ul>
+        <p>We use this to show your garden and send your reminders. It stays in the app’s storage on your phone and we cannot see it, unless you sign in for backup as described next. If you sign in, your sign-in session is kept in the iPhone Keychain. Apple may include app data in your iCloud or computer backups, under your own backup settings.</p>
 
-        <h2>Recovering your garden</h2>
-        <p>Backups run when the app is open and connected, after garden changes and when you return to the app. Settings shows the last successful backup and any saving errors. On another phone, choose the same Apple or Google sign-in option and account, and your saved garden is recovered automatically. Recovery adds the most recently saved garden to this phone and keeps its existing friends. Each installation keeps a separate backup; changes do not automatically merge between phones. Relink contacts and enable reminders on the new phone. Keep your old garden until you have checked the restored copy.</p>
+        <h2>Accounts and cloud backup (optional)</h2>
+        <p>You can sign in with Apple or Google to back up your garden. The app does not see your Apple or Google password.</p>
+        <ul>
+          <li>With Apple, we receive Apple’s identifier for your account and your email address. Apple gives a private relay address if you choose Hide My Email.</li>
+          <li>With Google, you sign in on a Google page in a secure browser window. Google shares your account identifier, your email address and basic profile details, such as your name and picture.</li>
+        </ul>
+        <p>This sign-in information goes to Supabase, the service that runs our accounts and stores backups. We use it only to recognise your account.</p>
+        <p>While you are signed in, the app uploads a backup containing: your name; your friends’ names and birthdays; how often you want to be in touch; your check-in history; your saved notes and their reminder dates; and your plants, garden positions, decorations and unlock progress, with their dates. Each backup is labelled with a random ID for this installation. If you linked a contact, the friend’s name and birthday taken from that contact are part of this.</p>
+        <p>The backup never includes phone numbers, contact identifiers, unfinished note drafts, your settings or your reminder time.</p>
+        <p>Backups are sent over an encrypted connection when you sign in, when you open the app and after you change your garden. Only your account can read or change them. They are not end-to-end encrypted. We use them only to keep your garden safe and restore it, for example on a new phone. Supabase also handles the technical details needed to run and protect the service, such as your IP address.</p>
+        <p>Logging out stops backups. It does not delete anything: your garden stays on your phone and your backups stay in the cloud until you delete your account.</p>
 
-        <h2>Skipping and logging out</h2>
-        <p>Creating an account is optional. If you are not signed in, the app offers it once, when your garden is open on or after your seventh day of using the app. You can skip it. While signed out, you can also open Back up my garden in Settings. Log out saves a separate local copy of your account garden, pauses cloud backups and shows the sign-in screen. Continue as guest opens a separate garden without an account connection. Guest changes are not sent to the account you logged out of. Signing back into the same account restores its local garden, including notes not yet backed up. Guest gardens are kept separately on this phone.</p>
+        <h2>Linked contacts (optional)</h2>
+        <p>You can link a friend to someone in your contacts. The app uses the iPhone contact picker, so it sees only the one contact you choose and never asks for access to your address book.</p>
+        <p>iOS gives the app the contact you choose. The app uses only its name (or company name, if there is no personal name), phone numbers and birthday, and discards the rest. It saves the contact’s identifier, name, first name, and the one phone number you pick with its label. The first name becomes the friend’s name, and the birthday’s month and day become the friend’s birthday.</p>
+        <p>The phone number and contact identifier stay on your phone. We use them only so you can open a message or call to that friend yourself. The app never messages or calls anyone on its own, never imports your address book and never changes your contacts.</p>
+        <p>If the contact has a photo, iOS may place a temporary copy in the app’s cache. The app does not use or upload it.</p>
 
-        <h2>Optional contact linking</h2>
-        <p>You can link a contact when you plant a friend or from their pane. Choose one contact and, if they have one, a phone number. The app saves that contact’s device identifier, display name, first name, chosen number and number label on this device. The contact’s first name becomes the friend’s name. If the contact has a birthday, its month and day become the friend’s birthday and are used for reminders. The friend’s name and birthday are included in your backup if you have an account. If the contact has a photo, your phone may keep a temporary copy in the app’s cache; the app does not use or upload it. On iPhone, the contact picker does not require address-book permission; Android asks for Contacts access. The app does not import your address book or modify device contacts. You can change or unlink the selection in the friend’s pane. The saved number is a snapshot; choose the contact again if their number changes.</p>
+        <h2>Dictation (optional)</h2>
+        <p>If you dictate a note, the app asks for microphone and speech recognition access. Apple’s speech recognition turns your voice into text, and your audio may be sent to Apple for that. The app saves only the text. It never saves or uploads audio. Typing a note needs neither permission.</p>
 
-        <h2>Optional dictation</h2>
-        <p>If you choose to dictate a note, the app asks for microphone and speech-recognition access. Your device’s speech-recognition service may send audio to Apple or your device’s speech provider for processing. The app saves the resulting text as a note; it does not save audio recordings. Typing notes does not require these permissions. You can revoke access in device settings.</p>
+        <h2>Reminders</h2>
+        <p>Reminders are scheduled on your phone. They are not sent through our servers. A reminder can show your name, a friend’s name, how long it has been since you were in touch, a birthday, a suggested message and, for a note reminder, the text of your note. Your iPhone’s notification preview settings control what shows on the lock screen.</p>
+        <p>Tapping a reminder for a friend with a linked number opens Messages, with a suggested message you can edit unless it is a note reminder. You decide whether to send it. The app records a check-in when Messages opens, whether or not you send anything.</p>
 
-        <h2>Reminders and your lock screen</h2>
-        <p>Reminders are scheduled locally on your device. They can show your name, a friend’s name, how long it has been since you were in touch, a birthday, a suggested message and, for a note follow-up, your note’s text. Use your device’s notification preview settings to control what appears on the lock screen. You can turn reminders off in the app’s Settings.</p>
+        <h2 id="diagnostics">Crash reports</h2>
+        <p>To find and fix bugs, the app sends reports to Sentry when it crashes, freezes or hits an error such as a failed save, sign-in or backup. It also tells Sentry when a session starts and ends, so we can see how often the app runs without crashing.</p>
+        <p>A report contains technical details: the app version, your iPhone model and iOS version, device state such as memory, low-power mode, temperature state, screen size and orientation, which part of the app failed and the technical steps just before. Reports carry a random ID for this installation. Crash and freeze reports created by the phone itself can also include its language, region, calendar, clock format and time zone, and a code derived from Apple’s identifier for our apps on your phone.</p>
+        <p>Reports are built to leave out what is in your garden. From reports created by the app’s own code, the app removes email addresses, phone numbers, identifiers and the details of links before sending. Crash and freeze reports created by the phone itself are sent as iOS produced them. In rare cases an unexpected error message could still contain a fragment of text from the app.</p>
+        <p>Sentry sees your IP address when the app connects. The app does not put it in reports, and we have set Sentry not to store it. We use crash reports only to diagnose problems, never to work out who or where you are.</p>
 
-        <h2>Opening a linked friend’s reminder</h2>
-        <p>Tapping a notification for a linked friend opens your messaging app addressed to the saved number and records a watering once Messages opens. Watering and birthday reminders prefill an editable suggested message; private note text is not copied into the draft. You choose whether to send a message. The app cannot confirm whether a message was sent, so that watering remains even if you cancel the message. If Messages cannot open, no watering is recorded. Without a linked number, the notification opens the friend’s pane.</p>
+        <h2>Anonymous usage counts</h2>
+        <p>To learn which features help, the app sends usage counts to PostHog. They record actions: opening the app, steps of the introduction, planting, watering or removing a friend, linking or unlinking a contact, saving a note and whether it was typed or dictated, allowing reminders and tapping one, opening Messages from a reminder and whether it worked, being offered an account and whether you skipped it, signing in and with which provider, restoring a backup, placing a decoration, unlocking a plant, turning sound on or off, and being asked for a rating.</p>
+        <p>Each count carries only yes-or-no or fixed-choice details, plus roughly how many friends are in your garden, roughly how long the app has been installed, whether you are signed in, the app’s name, version, build and update identifiers, iOS version, device type, screen size, the time, and a random session ID that changes between sessions.</p>
+        <p>Counts are tied to a random ID the app creates. They are not tied to your name, email, account or advertising identifier, and we do not combine them into a profile of you. They never include friends’ names, notes, birthdays, contact details or reminder text.</p>
+        <p>The app also fetches PostHog’s settings when it opens. PostHog sees your IP address when the app connects. We have set it to discard the address and not to look up your location. We use usage counts only to understand and improve the app.</p>
 
-        <h2 id="diagnostics">Crash reports and anonymous usage</h2>
-        <p>To find bugs and learn which features help, the app sends crash reports to Sentry and anonymous usage counts to PostHog, which process them on our behalf. Crash reports also cover freezes and errors the app recovers from, such as a failed save, sign-in or backup. They contain technical details such as the app version, device model, operating system version, the part of the app that failed and the technical steps just before it, including the web addresses the app contacted without any search details. They can also include the phone’s language and region settings, calendar and clock format, and time zone. We use these only to diagnose problems, not to work out where you are. The app also tells Sentry when a session starts and ends, so we can see how often it runs without crashing, and sends how long it took to open for some launches. They may carry a random ID for this installation. Usage counts record actions such as planting or watering a friend, with simple details like whether a contact was linked, roughly how many friends are in the garden, roughly how long the app has been installed and whether you are signed in. They include the app version, iOS version, device type and screen size. They are tied to a separate random ID created by the app, not to your name, email, account or advertising identifier. They never include friends’ names, notes, birthdays, contact details or reminder text, and they are not used for advertising or to track you across other apps. Both services see your IP address when the app connects; the app does not include it in reports, and we set both services to discard it. You can turn off Share crash reports or Share anonymous usage in Settings at any time. Turning off usage also erases its random ID and any counts not yet sent, and deleting your garden resets that ID. Sentry keeps crash reports for up to 90 days, and PostHog keeps usage counts for up to seven years. Turning a switch off does not remove what was already sent. Because it is not tied to your name or account, we cannot find which reports or counts are yours.</p>
+        <h2>App updates and ratings</h2>
+        <p>When the app opens, it asks Expo, which delivers our updates, whether a newer version is available. The request includes a random ID for this installation, the platform and the app’s version details, and after a failed update it may include that update’s identifier. If the app crashed while starting up, the request may also include the technical error message, which the app does not filter. Expo sees your IP address. The request never includes your account or your garden. It is needed to deliver updates, so it is not controlled by the Settings switches.</p>
+        <p>The app may ask iOS to show Apple’s rating request. Apple handles it, and we do not learn whether it appeared or what you chose.</p>
 
-        <h2>App updates</h2>
-        <p>When the app opens, it asks Expo, which delivers our updates, whether there is a newer version. The request includes a random ID for this installation, the platform and the app’s version details. If the app crashed the last time, it may also include a short technical error message. Expo sees your IP address when the app connects. The app does not add your account or your garden to the request. It is needed to deliver updates and is separate from the Settings switches. The random ID stays until you delete the app.</p>
+        <h2>Who we share data with</h2>
+        <p>We share data only with the services that run the app, and only for the purposes above:</p>
+        <ul>
+          <li>Supabase: accounts and backups</li>
+          <li>Sentry: crash reports</li>
+          <li>PostHog: usage counts</li>
+          <li>Expo: app updates</li>
+          <li>Apple or Google: signing you in, if you choose to</li>
+          <li>Apple: speech recognition, if you dictate</li>
+          <li>our email provider: if you contact support</li>
+        </ul>
+        <p>Supabase, Sentry, PostHog and Expo handle this data on our behalf. Each is bound by terms that require it to give your data the same or equal protection as this policy and Apple’s App Store rules require. Expo’s terms also let it use aggregated or de-identified data to improve its own products.</p>
+        <p>We do not sell your data or share it with advertisers or data brokers. These services may process data in the United States and other countries.</p>
 
-        <h2>Services that handle your data</h2>
-        <p>We share data only as needed to run the app, with the services described in this policy: Supabase for accounts and backups, Sentry for crash reports, PostHog for usage counts, Expo for app updates, and Apple or Google if you sign in with them. Any third party with whom we share your data is required to give it the same or equal protection as this policy describes and as Apple’s App Review Guidelines require. We do not share it with advertisers or data brokers.</p>
+        <h2>How long we keep data</h2>
+        <ul>
+          <li>On your phone: until you delete it, delete your garden or delete the app.</li>
+          <li>Cloud backups: until you delete your account. We keep one backup for each phone you sign in on, up to five per account. When a sixth phone signs in, the backup that has gone longest without an update is removed. After deletion, copies can remain in Supabase’s own recovery backups and security logs for a limited time.</li>
+          <li>Crash reports: up to 90 days.</li>
+          <li>Usage counts: up to one year.</li>
+          <li>Update requests: Expo keeps its records under its own policy. The random ID stays on your phone until you delete the app.</li>
+          <li>Support emails: as long as needed to answer you and meet legal obligations.</li>
+        </ul>
 
-        <h2 id="your-choices">Changing and deleting data</h2>
-        <p>You can edit a friend’s rhythm and birthday, unlink contacts, delete individual notes, and remove a friend by dragging their plant to the removal area. Removing a friend also deletes their notes, linked contact and check-in history; the next successful backup updates this installation’s saved copy. While signed in, Settings → Delete my account deletes your account, all its cloud garden backups and its active and saved local garden on this phone. A separate guest garden on this phone is kept. If cloud deletion fails, the app keeps this phone’s garden for retry. While using a guest garden, Delete my garden erases that guest garden, including its saved local copy. A garden saved on this phone from an account you logged out of is kept until you sign in and delete that account; sign in first to delete an account and its cloud backups. Other phones may retain local copies, and device contacts are not deleted. Cloud backups are retained until account deletion; provider recovery backups and security records may remain under the provider’s retention processes. A temporary copy of a linked contact’s photo may stay in the app’s cache until iOS clears it or you delete the app. Previously created device backups are controlled by your backup provider.</p>
+        <h2 id="your-choices">Your choices: withdrawing permission and deleting data</h2>
+        <p>You can change your mind at any time.</p>
+        <ul>
+          <li>Crash reports and usage counts: turn off Share crash reports or Share anonymous usage in Settings. Turning off usage also erases its random ID and any counts not yet sent. Reports and counts already sent are not tied to your name or account, so we cannot find which are yours.</li>
+          <li>Backups: log out in Settings to stop them.</li>
+          <li>Your account: Settings → Delete my account deletes your account, all its cloud backups and its garden on this phone. If you signed in with Apple, the app also revokes that sign-in with Apple. If you signed in with Google, you can also remove the app’s access in your Google Account settings. If cloud deletion fails, nothing on your phone is removed, so you can try again.</li>
+          <li>A garden without an account: Settings → Delete my garden erases it from this phone.</li>
+          <li>After logging out: that account’s garden stays stored on this phone until you sign back in and delete the account, or delete the app.</li>
+          <li>Single items: edit a friend’s rhythm or birthday, delete a note, unlink a contact, or remove a friend, which also deletes their notes, linked contact and check-in history.</li>
+          <li>Permissions: turn off reminders in the app’s Settings, and microphone, speech recognition or notifications in your iPhone’s Settings.</li>
+        </ul>
+        <p>Deleting an account does not remove gardens saved on your other phones, or a separate guest garden on this phone. Delete those on each phone.</p>
+        <p>You can also email <a href="mailto:sarah@atasteofadventure.com">sarah@atasteofadventure.com</a> to ask us to delete your account and backups, to ask for a copy or correction of your account data, or with any privacy question, even if you no longer have the app. We may need to confirm the account is yours.</p>
 
-        <h2>Withdrawing permission and asking for deletion</h2>
-        <p>You can change your mind at any time. Turn off Share crash reports or Share anonymous usage in Settings to stop sending them. Log out to stop cloud backups, or use Delete my account in Settings to delete your account and its cloud backups. Turn off reminders in the app’s Settings, unlink a contact in the friend’s pane, and turn off microphone, speech recognition or notifications in your device’s settings. You can also email support to ask us to delete your account, its backups or your support messages, or to ask a privacy question, including if you no longer have the app.</p>
+        <h2>Children</h2>
+        <p>Forget Me Not is not directed to children under 13, and we do not knowingly collect personal information from them.</p>
 
-        <h2>Contacting support</h2>
-        <p>If you email support, we receive your email address and the information and attachments you choose to include. We use them to respond and troubleshoot, and retain the conversation as long as needed for your request and related legal obligations. Email providers handle the conversation. You can ask us about access, correction or deletion of account data and support correspondence. We may need to verify account ownership; information legally required to be retained may be kept. We cannot recover a garden that was only stored on a lost device and was never successfully backed up.</p>
-
-        <h2>Opening website links</h2>
-        <p>The online privacy policy is hosted on GitHub Pages. GitHub may receive your IP address and request details when you visit, under its privacy statement. We have not added analytics, advertising or tracking to that page. Other linked websites apply their own privacy policies. Your garden and notes are not attached to those links.</p>
+        <h2>Contacting support and opening links</h2>
+        <p>If you email support, we receive your email address and whatever you choose to include, and we use it to reply and fix problems.</p>
+        <p>Links in the app, such as study sources, music credits and this policy, open in your browser. Those websites apply their own privacy policies. This policy is hosted on GitHub Pages, so GitHub receives your IP address when you visit. We have added no analytics, advertising or tracking to that page.</p>
 
         <h2>Changes to this policy</h2>
-        <p>If this policy changes, we update it here and change the date at the top. If a change affects how we use data you have already given us, we tell you in the app and ask for your permission where it is required.</p>
+        <p>If this policy changes, we update it here and change the date at the top. If we want to use data you have already given us in a new way, we will ask for your permission first.</p>
 
-        <p>Read the <a href="https://supabase.com/privacy">Supabase privacy policy</a>, <a href="https://www.apple.com/legal/privacy/">Apple privacy policy</a>, <a href="https://policies.google.com/privacy">Google privacy policy</a>, <a href="https://sentry.io/privacy/">Sentry privacy policy</a>, <a href="https://posthog.com/privacy">PostHog privacy policy</a>, <a href="https://expo.dev/privacy">Expo privacy policy</a>, and <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a> for those providers’ practices.</p>
+        <p>Privacy policies of the services named above: <a href="https://supabase.com/privacy">Supabase</a>, <a href="https://sentry.io/privacy/">Sentry</a>, <a href="https://posthog.com/privacy">PostHog</a>, <a href="https://expo.dev/privacy">Expo</a>, <a href="https://www.apple.com/legal/privacy/">Apple</a>, <a href="https://policies.google.com/privacy">Google</a>, <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>.</p>
       </section>
 
       <section id="music-credits" aria-labelledby="music-credits-heading">
@@ -113,7 +178,7 @@
           <li><a href="https://opengameart.org/content/ferviver">Ferviver</a> — cinameng (James Gargette).</li>
           <li><a href="https://opengameart.org/content/velo">VELO</a> — cinameng (James Gargette).</li>
           <li><a href="https://opengameart.org/content/summer-park-8bit-tune-loop">Summer Park - 8bit tune (loop)</a> — Scribe (Daniel Stephens).</li>
-          <li><a href="https://opengameart.org/content/i-think-id-stay-jungle-chill">I think I'd stay (jungle chill)</a> — Emmntt.</li>
+          <li><a href="https://opengameart.org/content/i-think-id-stay-jungle-chill">I think I'd stay (jungle chill)</a> — Emmntt (<a href="https://emmntt.tilda.ws">emmntt.tilda.ws</a>), licensed under <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>; adjusted recording.</li>
         </ul>
         <p>The dawn music was composed for Forget Me Not.</p>
         <h3>Sound effect credits</h3>
